@@ -1,6 +1,6 @@
-# Hi, I'm Bojan 👋
+# Bojan Spasovski
 
-**Full-Stack & AI Engineer** from North Macedonia, final-year Software Engineering student at FINKI.
+**Full-Stack & AI Engineer** based in Macedonia, final-year Software Engineering student at FINKI.
 
 I build full-stack web applications with AI inside them: RAG systems that answer from a company's own documents, AI agents that automate real workflows, and the backend, frontend, tests and deployment around them. Open to remote full-stack and AI engineering roles.
 
