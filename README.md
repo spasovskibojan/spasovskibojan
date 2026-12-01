@@ -1,23 +1,40 @@
 # Bojan Spasovski
 
-**Full-Stack & AI Engineer** based in Macedonia, final-year Software Engineering student at FINKI.
+Full-stack AI engineer. I build AI products that real clients use, and the parts that keep the AI honest: answers that cite a source or refuse, a person in the loop for risky cases, and evals in CI.
 
-I build full-stack web applications with AI inside them: RAG systems that answer from a company's own documents, AI agents that automate real workflows, and the backend, frontend, tests and deployment around them. Open to remote full-stack and AI engineering roles.
+For the past 1.5+ years I've been at FinqUP, where I joined as an intern in May 2025 and have been a Full-Stack AI Engineer since September 2025. I built **EmailAuto** on my own: three LLM agents (classifier, reasoner, writer) that sort incoming email and draft replies. In automatic mode it answers 86.6% of emails without a person and saves about an hour for every 12 emails, while a criticality score holds sensitive ones back for a human. I also work full-stack on an **AI bookkeeping SaaS** used by 14 companies, which saves about 11 minutes per invoice, and build the applications for an **on-premise appliance running fine-tuned local LLMs**, so client data stays on the client's hardware.
 
-### Featured projects
+That code is private, so what you see here is what I build on my own.
 
-- **[DocuBrain](https://github.com/spasovskibojan/DocuBrain)**: RAG document assistant. Chat with your PDFs and get answers that cite the exact file, page and passage. Hybrid search (dense + BM25, RRF) in Qdrant, a cross-encoder reranker, a self-correcting LangGraph pipeline, Docker and Kubernetes. [Demo video](https://www.youtube.com/watch?v=r9romrPRgfE)
-- **EmailAuto** *(private, FinqUP internship)*: AI email automation where three agents classify, reason about and draft replies to emails, with a RAG knowledge base per department.
-- **[Smart Routing App](https://github.com/spasovskibojan/Smart-routing-app)**: route planner that finds the best order of stops, with turn-by-turn navigation. React and Django REST Framework.
-- **[CryptoAnalysis](https://github.com/spasovskibojan/CryptoAnalysis)**: market dashboard with technical indicators, LSTM price predictions and news sentiment, split into FastAPI microservices.
+Final-year Software Engineering student at FINKI, Skopje (GPA 9.19 / 10), graduating June 2027.
 
-### Tech stack
+## Featured
 
-**AI / LLM:** RAG, LangChain, LangGraph, AI agents, Qdrant, Groq, Gemini, Langfuse  
-**Backend:** Python, FastAPI, Django / DRF, .NET, PostgreSQL, Redis  
-**Frontend:** React, Angular, JavaScript, TypeScript  
-**DevOps:** Docker, Kubernetes, GitHub Actions
+**[DocuBrain](https://github.com/spasovskibojan/DocuBrain)**: RAG document assistant ([demo video](https://www.youtube.com/watch?v=r9romrPRgfE)). Ask questions over your PDFs and get answers that cite the exact file, page and passage, or a refusal when the documents don't contain the answer: 3/3 unanswerable questions refused, expected fact in 30/30 answers. I compared four retrieval strategies on a 33-question golden set: hybrid search (dense + BM25 with RRF) in Qdrant reached Hit@1 0.97 vs 0.80 dense-only, and the cross-encoder reranker lowered accuracy on this corpus, which I report instead of hiding. Error analysis found the model citing the wrong contract version even when the right passage was retrieved; grouping passages by file fixed it, and I fixed the same blind spot in the RAGAS judge. Per-user data isolation, JWT auth, rate limiting, 35 tests against a real PostgreSQL database in GitHub Actions, Langfuse tracing on every request, Docker and Kubernetes. `Python` `FastAPI` `LangGraph` `Qdrant` `PostgreSQL` `Redis` `Langfuse` `React` `Kubernetes`
 
-### Contact
+## More projects
 
-[Portfolio](https://spasovskibojan.github.io/Portfolio/index.html) · [LinkedIn](https://www.linkedin.com/in/bojan-spasovski-mk2004/) · bojan.business04@gmail.com
+**[Smart Routing App](https://github.com/spasovskibojan/Smart-routing-app)**: multi-stop route planner ([live](https://smart-routing-app-1.onrender.com)) with 29 users since launch, including 2 dispatchers who use it every day. Add stops on the map or by address, get the shortest order for a round trip or one-way route by car, bike or on foot, with turn-by-turn directions. JWT login, saved routes per user, CSV import. `React 19` `React Leaflet` `Django REST Framework` `PostgreSQL` `OpenRouteService`
+
+**[CryptoAnalysis](https://github.com/spasovskibojan/CryptoAnalysis)**: crypto market dashboard ([live](https://cryptoanalysis-web.onrender.com)). Three deployed services for technical analysis, news sentiment and LSTM price prediction, with fallbacks when external APIs rate-limit. `Python` `Django` `FastAPI` `TensorFlow`
+
+**[BioSecure](https://github.com/spasovskibojan/BioSecure-Iris-Recognition-System)**: iris recognition for biometric authentication. Hough-transform segmentation, polar normalization, Gabor and LBP features, weighted cosine matching. `Python` `OpenCV` `Flask` `Docker`
+
+## Stack
+
+- **AI / LLM:** LLM agents, LangGraph, LangChain, RAG, hybrid search (BM25 + dense), Qdrant, local LLMs, Gemini, Groq, RAGAS, Langfuse
+- **Backend:** Python, FastAPI, Django REST Framework, Flask, background workers, IMAP / SMTP, C# / .NET
+- **Data:** PostgreSQL, Redis, Qdrant, Supabase
+- **Frontend:** TypeScript, React, Angular
+- **DevOps and quality:** Docker, Kubernetes, GitHub Actions, pytest
+- **Security:** JWT, role-based access, per-user and per-tenant data isolation, rate limiting
+
+## How I work
+
+I measure before I trust: golden sets and evals decide retrieval and prompt changes, even when the result goes against me. When the AI isn't sure or the case is sensitive, it refuses or a person decides. I use AI coding tools every day and I'm accountable for every line I ship.
+
+## Get in touch
+
+Open to remote full-stack AI engineering roles (CET).
+
+[Portfolio](https://spasovskibojan.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/bojan-spasovski-mk2004/) · bojan.business04@gmail.com
