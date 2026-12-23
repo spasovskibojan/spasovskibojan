@@ -37,4 +37,4 @@ I measure before I trust: golden sets and evals decide retrieval and prompt chan
 
 Open to remote full-stack AI engineering roles (CET).
 
-[Portfolio](https://bojanspasovski.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bojan-spasovski-mk2004/) · bojan.business04@gmail.com
+[LinkedIn](https://www.linkedin.com/in/bojan-spasovski-mk2004/) · bojan.business04@gmail.com
